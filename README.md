@@ -64,3 +64,4 @@
 ---
 
 更多：[TG 各国账号总览](https://github.com/lucas-deve-9877/tg-account-guide)
+<p>完整买号说明：<a href=https://nbid666.com/blog/tg-account-buy-guide-2026>TG账号怎么买？各国价格和避坑（2026）</a></p>
