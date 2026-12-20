@@ -3,11 +3,11 @@
 <p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/products/99pifa-tg-150?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_buy.png" alt="美国 TG 号 ¥9.9 起 立即购买" height="64"></a>
+  <a href="https://gg.tangping.icu/products/99pifa-tg-150?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_buy.png" alt="美国 TG 号 ¥9.9 起 立即购买" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_all.png" alt="全部商品" height="64"></a>
+  <a href="https://gg.tangping.icu/products?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_all.png" alt="全部商品" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_guide.png" alt="全部 TG 号" height="64"></a>
+  <a href="https://gg.tangping.icu/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-us"><img src="assets/tgus_guide.png" alt="全部 TG 号" height="64"></a>
 </p>
 
 <p align="center"><b>① 美国 TG 号</b> ¥9.9 起 自动发货 ｜ <b>② 全部 TG 号</b> 各国价格 ｜ <b>③ 登录教程</b> 风控注意</p>
@@ -31,7 +31,7 @@
 | 美国 +1（1–2 年） | ¥22.9 | 更老，适合长期 |
 | 美国 +1（2–3 天会员） | ¥15.9 | 带短期会员 |
 
-价格会变，以 [美国 TG 号商品页](https://nbid666.com/products/99pifa-tg-150?utm_source=github&utm_medium=repo&utm_campaign=tg-us) 实时价为准。
+价格会变，以 [美国 TG 号商品页](https://gg.tangping.icu/products/99pifa-tg-150?utm_source=github&utm_medium=repo&utm_campaign=tg-us) 实时价为准。
 
 ## 三、买之前问清楚
 
@@ -64,7 +64,7 @@
 ---
 
 更多：[TG 各国账号总览](https://github.com/lucas-deve-9877/tg-account-guide)
-<p>完整买号说明：<a href=https://nbid666.com/blog/tg-account-buy-guide-2026>TG账号怎么买？各国价格和避坑（2026）</a></p>
+<p>完整买号说明：<a href=https://gg.tangping.icu/blog/tg-account-buy-guide-2026>TG账号怎么买？各国价格和避坑（2026）</a></p>
 
 <!-- AUTO-REFRESH:START -->
 ## 最新动态（2026-12-21）
